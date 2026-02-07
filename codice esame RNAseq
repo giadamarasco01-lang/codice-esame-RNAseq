@@ -13,11 +13,11 @@ mkdir -p analysis
 cd analysis
 
 ## instead of copying - we create symbolic links to the original reads
-mkdir reads
+mkdir -p reads
 cd reads
 ln -s /home/gitpod/datiesame/raw_data/* .
 
-#devo lanciare salmon quindi nel terminale scrivo salmon e lo manddo, se mi da errore prima mando la riga 21 da export PATH e poi scrivo di nuovo salmon e lo mando
+#devo lanciare salmon quindi nel terminale scrivo salmon e lo mando, se mi da errore prima mando la riga 21 da export PATH e poi scrivo di nuovo salmon e lo mando
 ## export PATH=${PATH}:/opt/conda/bin
 
 
@@ -197,7 +197,7 @@ ego <- enrichGO( gene = sig_genes,
                  pAdjustMethod = "BH",
                  pvalueCutoff  = 0.05)
 
-#dopo aver mandato la riga 36 scrivo in console ego, se vicino ad enriched trovo un numero diverso da zero posso continuare, altrementi rimando il comando ma al posto di BP metto MF
+#dopo aver mandato la riga 192 scrivo in console ego, se vicino ad enriched trovo un numero diverso da zero posso continuare, altrementi rimando il comando ma al posto di BP (alla riga 196) metto MF
 #se ancora 0 cambio MF con CC
 ## writeLines(summary(ego), "enrich_GO_results.txt")
 
